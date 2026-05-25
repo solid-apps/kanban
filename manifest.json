@@ -1,0 +1,13 @@
+{
+  "name": "kanban — your Solid pod",
+  "short_name": "kanban",
+  "description": "A board view of your trackers — drag cards between columns. Same wf:Tracker data as tasks.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1226",
+  "theme_color": "#0f1226",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
